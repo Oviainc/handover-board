@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="260" viewBox="0 0 1060 260">
+<rect width="1060" height="260" fill="#f4f4f4"/>
+<text x="530" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#111111">Add, Carry Forward, Brief</text>
+<g font-family="Arial,sans-serif" font-size="16" fill="#111111">
+<g><rect x="30" y="80" width="300" height="110" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/><text x="180" y="125" text-anchor="middle" font-weight="700">1. Add the day's open items</text><text x="180" y="152" text-anchor="middle" font-size="13" fill="#666666">Text, owner, date added,</text><text x="180" y="170" text-anchor="middle" font-size="13" fill="#666666">optional due date</text></g>
+<text x="350" y="140" font-size="26">→</text>
+<g><rect x="385" y="80" width="290" height="110" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/><text x="530" y="125" text-anchor="middle" font-weight="700">2. Items carry forward</text><text x="530" y="152" text-anchor="middle" font-size="13" fill="#666666">Age in days, due today</text><text x="530" y="170" text-anchor="middle" font-size="13" fill="#666666">and overdue flagged</text></g>
+<text x="695" y="140" font-size="26">→</text>
+<g><rect x="730" y="80" width="300" height="110" rx="14" fill="#111111"/><text x="880" y="125" text-anchor="middle" font-weight="700" fill="#ffffff">3. Morning brief out</text><text x="880" y="152" text-anchor="middle" font-size="13" fill="#cccccc">Counts, oldest item, and</text><text x="880" y="170" text-anchor="middle" font-size="13" fill="#cccccc">the full open list with owners</text></g>
+</g>
+</svg>

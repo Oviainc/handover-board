@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="520" viewBox="0 0 1060 520">
+<rect width="1060" height="520" fill="#f4f4f4"/>
+<text x="40" y="58" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#111111">Handover Board</text>
+<text x="40" y="88" font-family="Arial,sans-serif" font-size="15" fill="#666666">English · Français · Español, local-first, no account</text>
+<rect x="40" y="115" width="980" height="360" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="65" y="155" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#111111">Open items, oldest first</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#111111">
+<rect x="65" y="175" width="930" height="52" rx="8" fill="#ffffff" stroke="#dcdcdc"/><text x="78" y="207">Confirm the delivery slot, Owner: Sam</text><rect x="855" y="188" width="110" height="26" rx="13" fill="#111111"/><text x="910" y="206" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">9 days</text>
+<rect x="65" y="240" width="930" height="52" rx="8" fill="#ffffff" stroke="#dcdcdc"/><text x="78" y="272">Send the revised quote, Owner: Ana, Due today</text><rect x="855" y="253" width="110" height="26" rx="13" fill="#666666"/><text x="910" y="271" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">3 days</text>
+<rect x="65" y="305" width="930" height="52" rx="8" fill="#ffffff" stroke="#dcdcdc"/><text x="78" y="337">Book the room for Thursday, Owner: Lee, Overdue</text><rect x="855" y="318" width="110" height="26" rx="13" fill="#eeeeee" stroke="#dcdcdc"/><text x="910" y="336" text-anchor="middle" fill="#111111" font-size="12" font-weight="700">1 day</text>
+<rect x="65" y="385" width="240" height="40" rx="999" fill="#000000"/><text x="185" y="410" text-anchor="middle" fill="#ffffff" font-weight="700">Build the morning brief</text>
+<text x="330" y="410" font-size="13" fill="#666666">Closing needs a note, and the note stays on the record.</text>
+</g>
+</svg>
