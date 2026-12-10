@@ -1,0 +1,58 @@
+# Tablero de traspaso
+
+**Un tablero de traspaso de fin de día trilingüe para equipos pequeños, local ante todo, sin cuenta, sin suscripción.**
+
+**Herramienta en vivo:** https://oviainc.github.io/handover-board/
+
+![Flujo: añadir los elementos abiertos del día, los elementos pasan al día siguiente, sale el resumen de la mañana](assets/workflow.svg)
+
+![Vista previa de la herramienta: un tablero con filas de elementos abiertos y distintivos de edad](assets/preview.svg)
+
+## Qué construimos
+
+Construimos este tablero para el momento que todo equipo pequeño conoce: el día termina, parte del trabajo está hecho y otra parte aún necesita un lugar para mañana. Cuando los elementos abiertos viven en la memoria, en hilos de mensajes o en papel, los más discretos se pierden. Aquí cada elemento abierto está en un solo tablero, con un responsable y una edad, hasta que el trabajo se cierra con una nota.
+
+Con esta herramienta, nosotros:
+
+- Añadimos un **elemento abierto** en segundos: el texto, el nombre del responsable, la fecha de alta y una fecha de vencimiento opcional
+- Dejamos que los elementos abiertos **pasen de un día al siguiente automáticamente**: el tablero muestra siempre cada elemento abierto, sin copiar nada a diario y sin empezar una lista nueva cada mañana
+- Mostramos la **edad de cada elemento abierto en días**, agrupada por distintivo: los elementos recientes se leen con sencillez, los más antiguos destacan con distintivos más fuertes, y los más viejos no pueden esconderse
+- Marcamos los elementos que **vencen hoy** y los elementos **vencidos**, leídos desde la fecha de vencimiento del registro, para que la urgencia venga del tablero y no de la memoria
+- Cerramos un elemento solo con una **nota de cierre**: el tablero pide la nota, rechaza una nota vacía y guarda la nota y la fecha de cierre en el registro
+- Mantenemos los **elementos cerrados visibles** en una lista de cerrados, con sus notas de cierre y sus fechas de cierre, para que el motivo por el que un elemento salió del tablero pueda leerse siempre
+- Componemos un **resumen de la mañana** solo desde el registro: la cuenta de elementos abiertos, los elementos que vencen hoy, los elementos vencidos, el elemento abierto más antiguo con su edad, y la lista completa de elementos abiertos con sus responsables, listo para copiar en un mensaje o leer en voz alta
+- Trabajamos en **español, inglés o francés** desde una sola barra de idioma, con el resumen de la mañana construido en el idioma elegido
+- Exportamos e importamos una **copia de seguridad JSON** de todo, para que el registro pueda pasar a otro dispositivo o guardarse como una copia de un momento dado
+
+## Para quién lo construimos
+
+Equipos pequeños que traspasan el trabajo al final del día: equipos de servicio, estudios, comercios, equipos de campo, consultas, oficinas, y cualquier equipo donde una tarea empezada por una persona puede ser terminada por otra, y donde la mañana necesita una respuesta clara a una sola pregunta, qué sigue abierto.
+
+## Trilingüe, como debe ser
+
+La interfaz cambia entre **Español, English y Français**. Cada etiqueta, cada marca, cada solicitud de cierre y el texto del resumen de la mañana están escritos en cada idioma, sin pasar por una traducción automática palabra por palabra. El tablero cambia como un todo, para que un equipo pueda llevar el traspaso en el idioma en el que se trabaja el día.
+
+## Cómo funciona la ventaja
+
+- **Sus datos se acumulan aquí.** Cada elemento que añadimos, dejamos envejecer y cerramos con una nota hace el registro más valioso. Ese historial estructurado y creciente de lo que siguió abierto y por qué se cerró forma un costo de cambio que ninguna lista en blanco puede igualar.
+- **La profundidad de idiomas es el nicho.** Las herramientas mundiales de tareas suelen añadir idiomas como una capa fina de traducción. Escribimos todo el flujo, la interfaz, las solicitudes de cierre y el resumen de la mañana, en español, inglés y francés desde el principio.
+- **El paso al día siguiente crea el hábito.** Un tablero que trae el día anterior por sí solo se instala en el ritmo diario: cerrar el día, empezar el día. Una herramienta que se instala en ese ritmo permanece.
+- **La nota de cierre se acumula.** Cada elemento cerrado lleva su nota y su fecha, para que los patrones se vuelvan visibles con el tiempo: qué tipos de elementos se alargan, qué responsables cargan el trabajo más antiguo y qué fechas de vencimiento se deslizan una y otra vez.
+- **La edad es honesta.** Un elemento no puede parecer nuevo por copiarse a una lista fresca. La edad del tablero se cuenta desde la fecha de alta, en el registro, cada día.
+- **El resumen viaja.** El resumen de la mañana es texto simple construido desde el registro, para que el tablero llegue a las personas por las herramientas de mensajes que un equipo ya usa, y para que los nuevos usuarios descubran el tablero por el propio resumen.
+
+## Local ante todo y privado
+
+No hay cuenta ni servidor. Todo se guarda solo en el almacenamiento local del navegador, en el dispositivo donde se usa la herramienta. Nada se envía a ninguna parte. Exporte una copia de seguridad con regularidad, e impórtela en otro dispositivo cuando lo necesite.
+
+## Uso
+
+Abra la herramienta, añada los elementos abiertos del día con sus responsables antes de que termine el día, y cree el resumen de la mañana al empezar el día siguiente. Cierre los elementos a medida que el trabajo llega, con una nota breve cada vez. Ningún paso de registro se interpone.
+
+## La versión gestionada: Run It From One Desk
+
+Creamos el Tablero de traspaso como la puerta de entrada gratuita de **Run It From One Desk**, el sistema de OVIA para llevar el día desde un solo lugar. El tablero sigue siendo gratuito en cualquier caso, y el registro sigue siendo suyo. Cuando el traspaso supera un solo tablero, el sistema gestionado toma el mismo ritmo: elementos abiertos, responsables, fechas de vencimiento, edades y notas de cierre guardados en un solo escritorio, el resumen de la mañana listo antes de que empiece el día, y el día más amplio, mensajes, documentos y seguimientos, llevado desde el mismo lugar. El sistema está simplemente ahí cuando el trabajo merece delegarse.
+
+## Licencia
+
+MIT, ver `LICENSE`.

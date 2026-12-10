@@ -1,0 +1,58 @@
+# Tableau de passation
+
+**Un tableau de passation de fin de journée trilingue pour les petites équipes, local d'abord, aucun compte, aucun abonnement.**
+
+**Outil en ligne :** https://oviainc.github.io/handover-board/
+
+![Déroulement : ajouter les éléments ouverts du jour, les éléments se reportent, le point du matin sort](assets/workflow.svg)
+
+![Aperçu de l'outil : un tableau avec des lignes d'éléments ouverts et des badges d'âge](assets/preview.svg)
+
+## Ce que nous avons construit
+
+Nous avons construit ce tableau pour le moment que chaque petite équipe connaît : la journée se termine, une partie du travail est faite, et une autre partie a encore besoin d'un endroit pour demain. Lorsque les éléments ouverts vivent dans la mémoire, dans des fils de discussion ou sur papier, les plus discrets se perdent. Ici, chaque élément ouvert se trouve sur un seul tableau, avec un responsable et un âge, jusqu'à ce que le travail se ferme avec une note.
+
+Avec cet outil, nous :
+
+- Ajoutons un **élément ouvert** en quelques secondes : le texte, le nom du responsable, la date d'ajout et une date d'échéance facultative
+- Laissons les éléments ouverts **se reporter de jour en jour automatiquement** : le tableau montre toujours chaque élément ouvert, sans copie quotidienne et sans nouvelle liste à commencer chaque matin
+- Montrons **l'âge de chaque élément ouvert en jours**, classé par badge : les éléments récents se lisent simplement, les plus anciens ressortent avec des badges plus forts, et les plus vieux ne peuvent pas se cacher
+- Signalons les éléments **à échéance aujourd'hui** et les éléments **en retard**, lus depuis la date d'échéance au dossier, pour que l'urgence vienne du tableau et non de la mémoire
+- Fermons un élément seulement avec une **note de fermeture** : le tableau demande la note, refuse une note vide, et garde la note et la date de fermeture au dossier
+- Gardons les **éléments fermés visibles** dans une liste des éléments fermés, avec leurs notes de fermeture et leurs dates de fermeture, pour que la raison de la sortie d'un élément du tableau puisse toujours se relire
+- Composons un **point du matin** à partir du dossier seulement : le nombre d'éléments ouverts, les éléments à échéance aujourd'hui, les éléments en retard, le plus ancien élément ouvert avec son âge, et la liste complète des éléments ouverts avec leurs responsables, prêt à copier dans un message ou à lire à voix haute
+- Travaillons en **français, en anglais ou en espagnol** depuis une seule barre de langue, avec le point du matin construit dans la langue choisie
+- Exportons et importons une **sauvegarde JSON** de tout, pour que le dossier puisse passer sur un autre appareil ou être gardé comme copie à un moment donné
+
+## Pour qui nous l'avons construit
+
+Les petites équipes qui transmettent le travail en fin de journée : équipes de service, studios, commerces, équipes de terrain, cabinets, bureaux, et toute équipe où une tâche commencée par une personne peut être terminée par une autre, et où le matin a besoin d'une réponse claire à une seule question, qu'est-ce qui reste ouvert.
+
+## Trilingue, correctement
+
+L'interface bascule entre **Français, English et Español**. Chaque libellé, chaque marque, chaque demande de fermeture et le texte du point du matin sont écrits dans chaque langue, sans passer par une traduction mot à mot automatique. Le tableau bascule dans son ensemble, pour qu'une équipe puisse mener la passation dans la langue où la journée se travaille.
+
+## Comment l'avantage se construit
+
+- **Vos données s'accumulent ici.** Chaque élément que nous ajoutons, faisons vieillir et fermons avec une note rend le dossier plus précieux. Cet historique structuré et grandissant de ce qui est resté ouvert et de la raison de sa fermeture forme un coût de changement qu'aucune liste vierge ne peut égaler.
+- **La profondeur des langues est le créneau.** Les outils de tâches mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit tout le déroulement, l'interface, les demandes de fermeture et le point du matin, en français, en anglais et en espagnol dès le départ.
+- **Le report crée l'habitude.** Un tableau qui ramène la veille tout seul s'installe dans le rythme quotidien : finir la journée, commencer la journée. Un outil qui s'installe dans ce rythme reste.
+- **La note de fermeture s'accumule.** Chaque élément fermé porte sa note et sa date, pour que les tendances deviennent visibles avec le temps : quels types d'éléments traînent, quels responsables portent le travail le plus ancien, et quelles dates d'échéance glissent sans cesse.
+- **L'âge est honnête.** Un élément ne peut pas paraître neuf en étant copié sur une liste fraîche. L'âge sur le tableau se compte depuis la date d'ajout, au dossier, chaque jour.
+- **Le point voyage.** Le point du matin est un texte simple construit à partir du dossier, pour que le tableau rejoigne les personnes par les outils de messagerie qu'une équipe utilise déjà, et que de nouveaux utilisateurs découvrent le tableau par le point lui-même.
+
+## Local d'abord et privé
+
+Il n'y a aucun compte et aucun serveur. Tout est stocké uniquement dans le stockage local du navigateur, sur l'appareil où l'outil est utilisé. Rien n'est envoyé nulle part. Exportez une sauvegarde régulièrement, et importez-la sur un autre appareil au besoin.
+
+## Utilisation
+
+Ouvrez l'outil, ajoutez les éléments ouverts du jour avec leurs responsables avant la fin de la journée, et construisez le point du matin au début du jour suivant. Fermez les éléments à mesure que le travail aboutit, avec une courte note à chaque fois. Aucune étape d'inscription ne se met en travers.
+
+## La version gérée : Run It From One Desk
+
+Nous avons conçu le Tableau de passation comme la porte d'entrée gratuite de **Run It From One Desk**, le système OVIA pour piloter la journée depuis un seul endroit. Le tableau reste gratuit dans tous les cas, et le dossier reste le vôtre. Lorsque la passation dépasse un seul tableau, le système géré reprend le même rythme : éléments ouverts, responsables, dates d'échéance, âges et notes de fermeture gardés sur un seul bureau, le point du matin prêt avant le début de la journée, et la journée plus large, messages, documents et suivis, pilotée depuis le même endroit. Le système est simplement là lorsque le travail mérite d'être confié.
+
+## Licence
+
+MIT, voir `LICENSE`.

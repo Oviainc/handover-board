@@ -1,1 +1,58 @@
-# handover-board
+# Handover Board
+
+**A trilingual day-end handover board for small teams, local-first, no account, no subscription.**
+
+**Live tool:** https://oviainc.github.io/handover-board/
+
+![Workflow: add the day's open items, items carry forward, morning brief out](assets/workflow.svg)
+
+![Preview of the tool: a board with open item rows and age badges](assets/preview.svg)
+
+## What we built
+
+We built this board for the moment every small team knows: the day ends, some work is done, and some work still needs a home for tomorrow. When open items live in memory, in chat threads, or on paper, the quiet ones get lost. Here every open item sits on one board, with an owner and an age, until the work closes with a note.
+
+With this tool, we:
+
+- Add an **open item** in seconds: the text, the owner name, the date added, and an optional due date
+- Let open items **carry forward day to day automatically**: the board always shows every open item, with no daily copying and no new list to start each morning
+- Show the **age of every open item in days**, grouped by badge: fresh items read plainly, older items stand out in stronger badges, and the oldest items cannot hide
+- Flag items **due today** and items **overdue**, read from the due date on the record, so urgency comes from the board and not from memory
+- Close an item only with a **closing note**: the board asks for the note, refuses an empty one, and keeps the note and the closing date on the record
+- Keep **closed items visible** in a closed list, with their closing notes and closing dates, so the reason an item left the board can always be read back
+- Compose a **morning brief** from the record only: the open item count, the items due today, the overdue items, the oldest open item with its age, and the full open list with owners, ready to copy into a message or read aloud
+- Work in **English, French, or Spanish** from one language bar, with the morning brief built in the language selected
+- Export and import a **JSON backup** of everything, so the record can move to another device or be kept as a snapshot
+
+## Who we built it for
+
+Small teams who hand work over at the end of the day: service teams, studios, shops, field crews, clinics, offices, and any team where a task started by one person may be finished by another, and where the morning needs a clear answer to one question, what is still open.
+
+## Trilingual, properly
+
+The interface switches between **English, Français, and Español**. Every label, flag, closing prompt, and the morning brief wording are written in each language, not passed through word-for-word machine translation. The board switches as a whole, so a team can run the handover in the language the day is worked in.
+
+## How the moat works
+
+- **Your data accumulates here.** Every item we add, age, and close with a note makes the record more valuable. That growing, structured history of what stayed open and why it closed is a switching cost no blank list can match.
+- **Language depth is the niche.** Global task tools often add languages as a thin translation layer. We wrote the full workflow, interface, closing prompts, and morning brief, in English, French, and Spanish from the start.
+- **Carry-forward is the habit.** A board that brings yesterday forward on its own sits in the daily rhythm: end the day, start the day. A tool that sits in that rhythm stays.
+- **The closing note compounds.** Every closed item carries its note and its date, so patterns become visible over time: which kinds of items linger, which owners carry the oldest work, and which due dates keep slipping.
+- **Age is honest.** An item cannot look new by being copied onto a fresh list. The age on the board is counted from the date added, on the record, every day.
+- **The brief travels.** The morning brief is plain text built from the record, so the board reaches people through the message tools a team already uses, and new users discover the board through the brief itself.
+
+## Local-first and private
+
+There is no account and no server. Everything is stored only in the browser's local storage on the device where it is used. Nothing is sent anywhere. Export a backup regularly, and import it on another device whenever needed.
+
+## Use it
+
+Open the tool, add the day's open items with owners before the day ends, and build the morning brief at the start of the next day. Close items as the work lands, with a short note each time. No sign-up step stands in the way.
+
+## The managed version: Run It From One Desk
+
+We built Handover Board as the free front door to **Run It From One Desk**, the OVIA system for running the day from a single place. The board stays free either way, and the record stays yours. When the handover outgrows a single board, the managed system takes the same rhythm over: open items, owners, due dates, ages, and closing notes kept on one desk, the morning brief ready before the day starts, and the wider day, messages, documents, and follow-ups, run from the same place. The system is simply there when the work is better handed over.
+
+## Licence
+
+MIT, see `LICENSE`.
