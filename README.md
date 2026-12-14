@@ -16,12 +16,13 @@ With this tool, we:
 
 - Open on a **fictional demo business**, Verano Studio, whose day-end handover carries five open items in English, French and Spanish with owners, ages and due flags already showing, and two items already closed with their notes, under a plainly labelled banner, so the morning brief already has something to work on; one click clears the demo permanently and starts empty
 - Add an **open item** in seconds: the text, the owner name, the date added, and an optional due date
+- Record a **next step** for every open item: set it when the item is added, or set, change, or clear it later from the open list; the step shows on the board, is counted in a By next step view, travels with the JSON backup, and is printed on the item's line in the morning brief, so the person taking over starts from an action, not a topic
 - Let open items **carry forward day to day automatically**: the board always shows every open item, with no daily copying and no new list to start each morning
 - Show the **age of every open item in days**, grouped by badge: fresh items read plainly, older items stand out in stronger badges, and the oldest items cannot hide
 - Flag items **due today** and items **overdue**, read from the due date on the record, so urgency comes from the board and not from memory
 - Close an item only with a **closing note**: the board asks for the note, refuses an empty one, and keeps the note and the closing date on the record
 - Keep **closed items visible** in a closed list, with their closing notes and closing dates, so the reason an item left the board can always be read back
-- Compose a **morning brief** from the record only: the open item count, the items due today, the overdue items, the oldest open item with its age, and the full open list with owners, ready to copy into a message or read aloud
+- Compose a **morning brief** from the record only: the open item count, the items due today, the overdue items, the oldest open item with its age, and the full open list with owners and their next steps, ready to copy into a message or read aloud
 - Work in the full OVIA language set from one **76-language picker**, with the morning brief built in English, French, or Spanish, in the language selected
 - Export and import a **JSON backup** of everything, so the record can move to another device or be kept as a snapshot
 
@@ -40,6 +41,7 @@ The interface carries the full OVIA language set: a **76-language picker**, Engl
 - **Carry-forward is the habit.** A board that brings yesterday forward on its own sits in the daily rhythm: end the day, start the day. A tool that sits in that rhythm stays.
 - **The closing note compounds.** Every closed item carries its note and its date, so patterns become visible over time: which kinds of items linger, which owners carry the oldest work, and which due dates keep slipping.
 - **Age is honest.** An item cannot look new by being copied onto a fresh list. The age on the board is counted from the date added, on the record, every day.
+- **The next step is part of the record.** An open item that only names a topic still depends on memory for what happens next. Here the action sits on the same record as the owner and the due date, and an item without one is visible as exactly that in the By next step view, so the board shows not only what is open, but what is actually ready to hand over.
 - **The brief travels.** The morning brief is plain text built from the record, so the board reaches people through the message tools a team already uses, and new users discover the board through the brief itself.
 
 ## Local-first and private

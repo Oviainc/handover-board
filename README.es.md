@@ -16,12 +16,13 @@ Con esta herramienta, nosotros:
 
 - Abrir con una **empresa ficticia de demostración**, Verano Studio, cuyo traspaso de fin de día lleva cinco elementos abiertos en inglés, francés y español con sus responsables, edades y marcas de vencimiento ya visibles, y dos elementos ya cerrados con sus notas, bajo un aviso claramente indicado, para que el resumen de la mañana ya tenga con qué trabajar; un clic borra la demostración para siempre y empieza vacío
 - Añadimos un **elemento abierto** en segundos: el texto, el nombre del responsable, la fecha de alta y una fecha de vencimiento opcional
+- Registramos un **próximo paso** para cada elemento abierto: definido al añadirlo, o definido, cambiado o borrado después desde la lista de elementos abiertos; el paso se muestra en el tablero, se cuenta en una vista Por próximo paso, viaja con la copia de seguridad JSON y se imprime en la línea del elemento en el resumen de la mañana, para que quien toma el relevo empiece desde una acción, no desde un tema
 - Dejamos que los elementos abiertos **pasen de un día al siguiente automáticamente**: el tablero muestra siempre cada elemento abierto, sin copiar nada a diario y sin empezar una lista nueva cada mañana
 - Mostramos la **edad de cada elemento abierto en días**, agrupada por distintivo: los elementos recientes se leen con sencillez, los más antiguos destacan con distintivos más fuertes, y los más viejos no pueden esconderse
 - Marcamos los elementos que **vencen hoy** y los elementos **vencidos**, leídos desde la fecha de vencimiento del registro, para que la urgencia venga del tablero y no de la memoria
 - Cerramos un elemento solo con una **nota de cierre**: el tablero pide la nota, rechaza una nota vacía y guarda la nota y la fecha de cierre en el registro
 - Mantenemos los **elementos cerrados visibles** en una lista de cerrados, con sus notas de cierre y sus fechas de cierre, para que el motivo por el que un elemento salió del tablero pueda leerse siempre
-- Componemos un **resumen de la mañana** solo desde el registro: la cuenta de elementos abiertos, los elementos que vencen hoy, los elementos vencidos, el elemento abierto más antiguo con su edad, y la lista completa de elementos abiertos con sus responsables, listo para copiar en un mensaje o leer en voz alta
+- Componemos un **resumen de la mañana** solo desde el registro: la cuenta de elementos abiertos, los elementos que vencen hoy, los elementos vencidos, el elemento abierto más antiguo con su edad, y la lista completa de elementos abiertos con sus responsables y sus próximos pasos, listo para copiar en un mensaje o leer en voz alta
 - Trabajamos en el conjunto completo de idiomas de OVIA desde un solo **selector de 76 idiomas**, con el resumen de la mañana construido en español, inglés o francés, en el idioma elegido
 - Exportamos e importamos una **copia de seguridad JSON** de todo, para que el registro pueda pasar a otro dispositivo o guardarse como una copia de un momento dado
 
@@ -40,6 +41,7 @@ La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 i
 - **El paso al día siguiente crea el hábito.** Un tablero que trae el día anterior por sí solo se instala en el ritmo diario: cerrar el día, empezar el día. Una herramienta que se instala en ese ritmo permanece.
 - **La nota de cierre se acumula.** Cada elemento cerrado lleva su nota y su fecha, para que los patrones se vuelvan visibles con el tiempo: qué tipos de elementos se alargan, qué responsables cargan el trabajo más antiguo y qué fechas de vencimiento se deslizan una y otra vez.
 - **La edad es honesta.** Un elemento no puede parecer nuevo por copiarse a una lista fresca. La edad del tablero se cuenta desde la fecha de alta, en el registro, cada día.
+- **El próximo paso es parte del registro.** Un elemento abierto que solo nombra un tema sigue dependiendo de la memoria para lo que sigue. Aquí la acción está en el mismo registro que el responsable y la fecha de vencimiento, y un elemento sin paso se ve como tal en la vista Por próximo paso, para que el tablero muestre no solo lo que sigue abierto, sino lo que está realmente listo para entregar.
 - **El resumen viaja.** El resumen de la mañana es texto simple construido desde el registro, para que el tablero llegue a las personas por las herramientas de mensajes que un equipo ya usa, y para que los nuevos usuarios descubran el tablero por el propio resumen.
 
 ## Local ante todo y privado

@@ -16,12 +16,13 @@ Avec cet outil, nous :
 
 - Ouvrir sur une **entreprise fictive de démonstration**, Verano Studio, dont la passation de fin de journée porte cinq éléments ouverts en anglais, en français et en espagnol avec leurs responsables, leurs âges et leurs marques d'échéance déjà visibles, et deux éléments déjà fermés avec leurs notes, sous une bannière clairement indiquée, pour que le point du matin ait déjà de quoi travailler ; un clic efface la démonstration définitivement et repart de zéro
 - Ajoutons un **élément ouvert** en quelques secondes : le texte, le nom du responsable, la date d'ajout et une date d'échéance facultative
+- Consignons une **prochaine action** pour chaque élément ouvert : définie à l'ajout, ou définie, modifiée ou effacée plus tard depuis la liste des éléments ouverts ; l'action s'affiche sur le tableau, se compte dans une vue Par prochaine action, voyage avec la sauvegarde JSON et s'imprime sur la ligne de l'élément dans le point du matin, pour que la personne qui prend la suite parte d'une action, pas d'un sujet
 - Laissons les éléments ouverts **se reporter de jour en jour automatiquement** : le tableau montre toujours chaque élément ouvert, sans copie quotidienne et sans nouvelle liste à commencer chaque matin
 - Montrons **l'âge de chaque élément ouvert en jours**, classé par badge : les éléments récents se lisent simplement, les plus anciens ressortent avec des badges plus forts, et les plus vieux ne peuvent pas se cacher
 - Signalons les éléments **à échéance aujourd'hui** et les éléments **en retard**, lus depuis la date d'échéance au dossier, pour que l'urgence vienne du tableau et non de la mémoire
 - Fermons un élément seulement avec une **note de fermeture** : le tableau demande la note, refuse une note vide, et garde la note et la date de fermeture au dossier
 - Gardons les **éléments fermés visibles** dans une liste des éléments fermés, avec leurs notes de fermeture et leurs dates de fermeture, pour que la raison de la sortie d'un élément du tableau puisse toujours se relire
-- Composons un **point du matin** à partir du dossier seulement : le nombre d'éléments ouverts, les éléments à échéance aujourd'hui, les éléments en retard, le plus ancien élément ouvert avec son âge, et la liste complète des éléments ouverts avec leurs responsables, prêt à copier dans un message ou à lire à voix haute
+- Composons un **point du matin** à partir du dossier seulement : le nombre d'éléments ouverts, les éléments à échéance aujourd'hui, les éléments en retard, le plus ancien élément ouvert avec son âge, et la liste complète des éléments ouverts avec leurs responsables et leurs prochaines actions, prêt à copier dans un message ou à lire à voix haute
 - Travaillons dans l'ensemble complet des langues OVIA depuis un seul **sélecteur de 76 langues**, avec le point du matin construit en français, en anglais ou en espagnol, dans la langue choisie
 - Exportons et importons une **sauvegarde JSON** de tout, pour que le dossier puisse passer sur un autre appareil ou être gardé comme copie à un moment donné
 
@@ -40,6 +41,7 @@ L'interface porte l'ensemble complet des langues OVIA : un **sélecteur de 76 la
 - **Le report crée l'habitude.** Un tableau qui ramène la veille tout seul s'installe dans le rythme quotidien : finir la journée, commencer la journée. Un outil qui s'installe dans ce rythme reste.
 - **La note de fermeture s'accumule.** Chaque élément fermé porte sa note et sa date, pour que les tendances deviennent visibles avec le temps : quels types d'éléments traînent, quels responsables portent le travail le plus ancien, et quelles dates d'échéance glissent sans cesse.
 - **L'âge est honnête.** Un élément ne peut pas paraître neuf en étant copié sur une liste fraîche. L'âge sur le tableau se compte depuis la date d'ajout, au dossier, chaque jour.
+- **La prochaine action fait partie du dossier.** Un élément ouvert qui ne nomme qu'un sujet dépend encore de la mémoire pour la suite. Ici, l'action se trouve sur le même dossier que le responsable et la date d'échéance, et un élément sans action se voit comme tel dans la vue Par prochaine action, pour que le tableau montre non seulement ce qui reste ouvert, mais ce qui est réellement prêt à transmettre.
 - **Le point voyage.** Le point du matin est un texte simple construit à partir du dossier, pour que le tableau rejoigne les personnes par les outils de messagerie qu'une équipe utilise déjà, et que de nouveaux utilisateurs découvrent le tableau par le point lui-même.
 
 ## Local d'abord et privé
