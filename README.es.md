@@ -14,6 +14,7 @@ Construimos este tablero para el momento que todo equipo pequeño conoce: el dí
 
 Con esta herramienta, nosotros:
 
+- Abrir con una **empresa ficticia de demostración**, Verano Studio, cuyo traspaso de fin de día lleva cinco elementos abiertos en inglés, francés y español con sus responsables, edades y marcas de vencimiento ya visibles, y dos elementos ya cerrados con sus notas, bajo un aviso claramente indicado, para que el resumen de la mañana ya tenga con qué trabajar; un clic borra la demostración para siempre y empieza vacío
 - Añadimos un **elemento abierto** en segundos: el texto, el nombre del responsable, la fecha de alta y una fecha de vencimiento opcional
 - Dejamos que los elementos abiertos **pasen de un día al siguiente automáticamente**: el tablero muestra siempre cada elemento abierto, sin copiar nada a diario y sin empezar una lista nueva cada mañana
 - Mostramos la **edad de cada elemento abierto en días**, agrupada por distintivo: los elementos recientes se leen con sencillez, los más antiguos destacan con distintivos más fuertes, y los más viejos no pueden esconderse
@@ -21,16 +22,16 @@ Con esta herramienta, nosotros:
 - Cerramos un elemento solo con una **nota de cierre**: el tablero pide la nota, rechaza una nota vacía y guarda la nota y la fecha de cierre en el registro
 - Mantenemos los **elementos cerrados visibles** en una lista de cerrados, con sus notas de cierre y sus fechas de cierre, para que el motivo por el que un elemento salió del tablero pueda leerse siempre
 - Componemos un **resumen de la mañana** solo desde el registro: la cuenta de elementos abiertos, los elementos que vencen hoy, los elementos vencidos, el elemento abierto más antiguo con su edad, y la lista completa de elementos abiertos con sus responsables, listo para copiar en un mensaje o leer en voz alta
-- Trabajamos en **español, inglés o francés** desde una sola barra de idioma, con el resumen de la mañana construido en el idioma elegido
+- Trabajamos en el conjunto completo de idiomas de OVIA desde un solo **selector de 76 idiomas**, con el resumen de la mañana construido en español, inglés o francés, en el idioma elegido
 - Exportamos e importamos una **copia de seguridad JSON** de todo, para que el registro pueda pasar a otro dispositivo o guardarse como una copia de un momento dado
 
 ## Para quién lo construimos
 
 Equipos pequeños que traspasan el trabajo al final del día: equipos de servicio, estudios, comercios, equipos de campo, consultas, oficinas, y cualquier equipo donde una tarea empezada por una persona puede ser terminada por otra, y donde la mañana necesita una respuesta clara a una sola pregunta, qué sigue abierto.
 
-## Trilingüe, como debe ser
+## Los idiomas, como debe ser
 
-La interfaz cambia entre **Español, English y Français**. Cada etiqueta, cada marca, cada solicitud de cierre y el texto del resumen de la mañana están escritos en cada idioma, sin pasar por una traducción automática palabra por palabra. El tablero cambia como un todo, para que un equipo pueda llevar el traspaso en el idioma en el que se trabaja el día.
+La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 idiomas**, el inglés como fuente, los textos en francés y español escritos a mano, y los otros 73 idiomas pasando por el mismo flujo de traducción que el sitio de OVIA. El resumen de la mañana sigue escrito en **español, inglés o francés**, en el idioma escrito a mano elegido para él. Cada etiqueta, cada marca, cada solicitud de cierre y el texto del resumen, en cada uno de esos tres idiomas, están escritos en ese idioma, sin pasar por una traducción automática palabra por palabra. El tablero cambia como un todo, para que un equipo pueda llevar el traspaso en el idioma en el que se trabaja el día.
 
 ## Cómo funciona la ventaja
 

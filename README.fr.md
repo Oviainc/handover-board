@@ -14,6 +14,7 @@ Nous avons construit ce tableau pour le moment que chaque petite équipe connaî
 
 Avec cet outil, nous :
 
+- Ouvrir sur une **entreprise fictive de démonstration**, Verano Studio, dont la passation de fin de journée porte cinq éléments ouverts en anglais, en français et en espagnol avec leurs responsables, leurs âges et leurs marques d'échéance déjà visibles, et deux éléments déjà fermés avec leurs notes, sous une bannière clairement indiquée, pour que le point du matin ait déjà de quoi travailler ; un clic efface la démonstration définitivement et repart de zéro
 - Ajoutons un **élément ouvert** en quelques secondes : le texte, le nom du responsable, la date d'ajout et une date d'échéance facultative
 - Laissons les éléments ouverts **se reporter de jour en jour automatiquement** : le tableau montre toujours chaque élément ouvert, sans copie quotidienne et sans nouvelle liste à commencer chaque matin
 - Montrons **l'âge de chaque élément ouvert en jours**, classé par badge : les éléments récents se lisent simplement, les plus anciens ressortent avec des badges plus forts, et les plus vieux ne peuvent pas se cacher
@@ -21,16 +22,16 @@ Avec cet outil, nous :
 - Fermons un élément seulement avec une **note de fermeture** : le tableau demande la note, refuse une note vide, et garde la note et la date de fermeture au dossier
 - Gardons les **éléments fermés visibles** dans une liste des éléments fermés, avec leurs notes de fermeture et leurs dates de fermeture, pour que la raison de la sortie d'un élément du tableau puisse toujours se relire
 - Composons un **point du matin** à partir du dossier seulement : le nombre d'éléments ouverts, les éléments à échéance aujourd'hui, les éléments en retard, le plus ancien élément ouvert avec son âge, et la liste complète des éléments ouverts avec leurs responsables, prêt à copier dans un message ou à lire à voix haute
-- Travaillons en **français, en anglais ou en espagnol** depuis une seule barre de langue, avec le point du matin construit dans la langue choisie
+- Travaillons dans l'ensemble complet des langues OVIA depuis un seul **sélecteur de 76 langues**, avec le point du matin construit en français, en anglais ou en espagnol, dans la langue choisie
 - Exportons et importons une **sauvegarde JSON** de tout, pour que le dossier puisse passer sur un autre appareil ou être gardé comme copie à un moment donné
 
 ## Pour qui nous l'avons construit
 
 Les petites équipes qui transmettent le travail en fin de journée : équipes de service, studios, commerces, équipes de terrain, cabinets, bureaux, et toute équipe où une tâche commencée par une personne peut être terminée par une autre, et où le matin a besoin d'une réponse claire à une seule question, qu'est-ce qui reste ouvert.
 
-## Trilingue, correctement
+## Les langues, correctement
 
-L'interface bascule entre **Français, English et Español**. Chaque libellé, chaque marque, chaque demande de fermeture et le texte du point du matin sont écrits dans chaque langue, sans passer par une traduction mot à mot automatique. Le tableau bascule dans son ensemble, pour qu'une équipe puisse mener la passation dans la langue où la journée se travaille.
+L'interface porte l'ensemble complet des langues OVIA : un **sélecteur de 76 langues**, l'anglais comme source, les libellés français et espagnols rédigés à la main, et les 73 autres langues passant par le même flux de traduction que le site OVIA. Le point du matin reste rédigé en **français, en anglais ou en espagnol**, dans la langue rédigée à la main choisie pour lui. Chaque libellé, chaque marque, chaque demande de fermeture et le texte du point, dans chacune de ces trois langues, sont écrits dans cette langue, sans passer par une traduction mot à mot automatique. Le tableau bascule dans son ensemble, pour qu'une équipe puisse mener la passation dans la langue où la journée se travaille.
 
 ## Comment l'avantage se construit
 

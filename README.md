@@ -14,6 +14,7 @@ We built this board for the moment every small team knows: the day ends, some wo
 
 With this tool, we:
 
+- Open on a **fictional demo business**, Verano Studio, whose day-end handover carries five open items in English, French and Spanish with owners, ages and due flags already showing, and two items already closed with their notes, under a plainly labelled banner, so the morning brief already has something to work on; one click clears the demo permanently and starts empty
 - Add an **open item** in seconds: the text, the owner name, the date added, and an optional due date
 - Let open items **carry forward day to day automatically**: the board always shows every open item, with no daily copying and no new list to start each morning
 - Show the **age of every open item in days**, grouped by badge: fresh items read plainly, older items stand out in stronger badges, and the oldest items cannot hide
@@ -21,16 +22,16 @@ With this tool, we:
 - Close an item only with a **closing note**: the board asks for the note, refuses an empty one, and keeps the note and the closing date on the record
 - Keep **closed items visible** in a closed list, with their closing notes and closing dates, so the reason an item left the board can always be read back
 - Compose a **morning brief** from the record only: the open item count, the items due today, the overdue items, the oldest open item with its age, and the full open list with owners, ready to copy into a message or read aloud
-- Work in **English, French, or Spanish** from one language bar, with the morning brief built in the language selected
+- Work in the full OVIA language set from one **76-language picker**, with the morning brief built in English, French, or Spanish, in the language selected
 - Export and import a **JSON backup** of everything, so the record can move to another device or be kept as a snapshot
 
 ## Who we built it for
 
 Small teams who hand work over at the end of the day: service teams, studios, shops, field crews, clinics, offices, and any team where a task started by one person may be finished by another, and where the morning needs a clear answer to one question, what is still open.
 
-## Trilingual, properly
+## Languages, properly
 
-The interface switches between **English, Français, and Español**. Every label, flag, closing prompt, and the morning brief wording are written in each language, not passed through word-for-word machine translation. The board switches as a whole, so a team can run the handover in the language the day is worked in.
+The interface carries the full OVIA language set: a **76-language picker**, English as the source, the French and Spanish interface wording written by hand, and the other 73 languages running through the same translate flow as the OVIA site. The morning brief stays written in **English, French, or Spanish**, in the hand-set language chosen for it. Every label, flag, closing prompt, and the brief wording in each of those three languages are written in that language, not passed through word-for-word machine translation. The board switches as a whole, so a team can run the handover in the language the day is worked in.
 
 ## How the moat works
 
