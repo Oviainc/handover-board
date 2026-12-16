@@ -1,6 +1,6 @@
 # Tablero de traspaso
 
-**Un tablero de traspaso de fin de día trilingüe para equipos pequeños, local ante todo, sin cuenta, sin suscripción.**
+**Un tablero de traspaso de fin de día para equipos pequeños, local ante todo, sin cuenta, sin suscripción: resúmenes de la mañana escritos en español, inglés y francés, interfaz en 76 idiomas.**
 
 **Herramienta en vivo:** https://oviainc.github.io/handover-board/
 
@@ -39,7 +39,7 @@ La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 i
 ## Cómo funciona la ventaja
 
 - **Sus datos se acumulan aquí.** Cada elemento que añadimos, dejamos envejecer y cerramos con una nota hace el registro más valioso. Ese historial estructurado y creciente de lo que siguió abierto y por qué se cerró forma un costo de cambio que ninguna lista en blanco puede igualar.
-- **La profundidad de idiomas es el nicho.** Las herramientas mundiales de tareas suelen añadir idiomas como una capa fina de traducción. Escribimos todo el flujo, la interfaz, las solicitudes de cierre y el resumen de la mañana, en español, inglés y francés desde el principio.
+- **La profundidad de idiomas es el nicho.** Las herramientas mundiales de tareas suelen añadir idiomas como una capa fina de traducción. Escribimos todo el flujo, las solicitudes de cierre y el resumen de la mañana, en español, inglés y francés desde el principio, y la interfaz lleva 76 idiomas.
 - **El paso al día siguiente crea el hábito.** Un tablero que trae el día anterior por sí solo se instala en el ritmo diario: cerrar el día, empezar el día. Una herramienta que se instala en ese ritmo permanece.
 - **La nota de cierre se acumula.** Cada elemento cerrado lleva su nota y su fecha, para que los patrones se vuelvan visibles con el tiempo: qué tipos de elementos se alargan, qué responsables cargan el trabajo más antiguo y qué fechas de vencimiento se deslizan una y otra vez.
 - **La edad es honesta.** Un elemento no puede parecer nuevo por copiarse a una lista fresca. La edad del tablero se cuenta desde la fecha de alta, en el registro, cada día.

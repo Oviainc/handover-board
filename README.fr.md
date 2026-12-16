@@ -1,6 +1,6 @@
 # Tableau de passation
 
-**Un tableau de passation de fin de journée trilingue pour les petites équipes, local d'abord, aucun compte, aucun abonnement.**
+**Un tableau de passation de fin de journée pour les petites équipes, local d'abord, aucun compte, aucun abonnement : points du matin écrits en français, anglais et espagnol, interface en 76 langues.**
 
 **Outil en ligne :** https://oviainc.github.io/handover-board/
 
@@ -39,7 +39,7 @@ L'interface porte l'ensemble complet des langues OVIA : un **sélecteur de 76 la
 ## Comment l'avantage se construit
 
 - **Vos données s'accumulent ici.** Chaque élément que nous ajoutons, faisons vieillir et fermons avec une note rend le dossier plus précieux. Cet historique structuré et grandissant de ce qui est resté ouvert et de la raison de sa fermeture forme un coût de changement qu'aucune liste vierge ne peut égaler.
-- **La profondeur des langues est le créneau.** Les outils de tâches mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit tout le déroulement, l'interface, les demandes de fermeture et le point du matin, en français, en anglais et en espagnol dès le départ.
+- **La profondeur des langues est le créneau.** Les outils de tâches mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit tout le déroulement, les demandes de fermeture et le point du matin, en français, en anglais et en espagnol dès le départ, et l'interface porte 76 langues.
 - **Le report crée l'habitude.** Un tableau qui ramène la veille tout seul s'installe dans le rythme quotidien : finir la journée, commencer la journée. Un outil qui s'installe dans ce rythme reste.
 - **La note de fermeture s'accumule.** Chaque élément fermé porte sa note et sa date, pour que les tendances deviennent visibles avec le temps : quels types d'éléments traînent, quels responsables portent le travail le plus ancien, et quelles dates d'échéance glissent sans cesse.
 - **L'âge est honnête.** Un élément ne peut pas paraître neuf en étant copié sur une liste fraîche. L'âge sur le tableau se compte depuis la date d'ajout, au dossier, chaque jour.

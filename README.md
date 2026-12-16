@@ -1,6 +1,6 @@
 # Handover Board
 
-**A trilingual day-end handover board for small teams, local-first, no account, no subscription.**
+**A local-first day-end handover board for small teams: morning briefs written in English, French and Spanish, an interface in 76 languages, no account, no subscription.**
 
 **Live tool:** https://oviainc.github.io/handover-board/
 
@@ -39,7 +39,7 @@ The interface carries the full OVIA language set: a **76-language picker**, Engl
 ## How the moat works
 
 - **Your data accumulates here.** Every item we add, age, and close with a note makes the record more valuable. That growing, structured history of what stayed open and why it closed is a switching cost no blank list can match.
-- **Language depth is the niche.** Global task tools often add languages as a thin translation layer. We wrote the full workflow, interface, closing prompts, and morning brief, in English, French, and Spanish from the start.
+- **Language depth is the niche.** Global task tools often add languages as a thin translation layer. We wrote the full workflow, closing prompts, and morning brief in English, French, and Spanish from the start, and the interface carries 76 languages.
 - **Carry-forward is the habit.** A board that brings yesterday forward on its own sits in the daily rhythm: end the day, start the day. A tool that sits in that rhythm stays.
 - **The closing note compounds.** Every closed item carries its note and its date, so patterns become visible over time: which kinds of items linger, which owners carry the oldest work, and which due dates keep slipping.
 - **Age is honest.** An item cannot look new by being copied onto a fresh list. The age on the board is counted from the date added, on the record, every day.
